@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>GlamorousGrammyGlowUp AI Chibi Generator</title>
+
+<style>
+
+body{
+background:#0d0d1f;
+font-family:Arial;
+color:white;
+padding:40px;
+}
+
+.container{
+max-width:1100px;
+margin:auto;
+background:#151533;
+padding:40px;
+border-radius:12px;
+border:3px solid #4F46E5;
+}
+
+h1{
+color:#F59E0B;
+}
+
+select,input,button{
+width:100%;
+padding:10px;
+margin-top:8px;
+margin-bottom:15px;
+border-radius:6px;
+border:none;
+}
+
+button{
+background:#4F46E5;
+color:white;
+font-weight:bold;
+cursor:pointer;
+}
+
+button:hover{
+background:#F59E0B;
+}
+
+textarea{
+width:100%;
+height:240px;
+background:black;
+color:#F59E0B;
+padding:15px;
+border:2px solid #4F46E5;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>✨ GlamorousGrammyGlowUp Chibi Portrait Generator</h1>
+
+<label>Gender</label>
+
+<select id="gender">
+<option>None</option>
+<option>Female</option>
+<option>Male</option>
+</select>
+
+
+<label>Race</label>
+
+<select id="race">
+
+<option>None</option>
+<option>African</option>
+<option>African American</option>
+<option>Arab</option>
+<option>Asian</option>
+<option>Caribbean</option>
+<option>East Asian</option>
+<option>European</option>
+<option>Filipino</option>
+<option>Hispanic</option>
+<option>Indian</option>
+<option>Indigenous</option>
+<option>Italian</option>
+<option>Japanese</option>
+<option>Korean</option>
+<option>Latina</option>
+<option>Middle Eastern</option>
+<option>Mixed Race</option>
+<option>Native American</option>
+<option>Pacific Islander</option>
+<option>South Asian</option>
+
+</select>
+
+
+<label>Eye Color</label>
+
+<select id="eyes">
+
+<option>None</option>
+<option>Amber</option>
+<option>Aqua</option>
+<option>Black</option>
+<option>Blue</option>
+<option>Brown</option>
+<option>Dark Brown</option>
+<option>Emerald</option>
+<option>Golden</option>
+<option>Gray</option>
+<option>Hazel</option>
+<option>Ice Blue</option>
+<option>Lavender</option>
+<option>Olive</option>
+<option>Pink</option>
+<option>Red</option>
+<option>Silver</option>
+<option>Teal</option>
+<option>Turquoise</option>
+<option>Violet</option>
+
+</select>
+
+
+<label>Hair Style</label>
+
+<select id="hair">
+
+<option>None</option>
+<option>Afro</option>
+<option>Bantu Knots</option>
+<option>Box Braids</option>
+<option>Bubble Ponytail</option>
+<option>Buzz Cut</option>
+<option>Curly Bob</option>
+<option>Dreadlocks</option>
+<option>Finger Waves</option>
+<option>High Ponytail</option>
+<option>Kinky Twists</option>
+<option>Layered Waves</option>
+<option>Loc Bun</option>
+<option>Pixie Cut</option>
+<option>Shag Cut</option>
+<option>Silk Press</option>
+<option>Space Buns</option>
+<option>Spiky Hair</option>
+<option>Twin Puffs</option>
+<option>Wavy Lob</option>
+
+</select>
+
+
+<label>Skin Tone</label>
+
+<input type="range" id="skin" min="1" max="10">
+
+
+<label>Pose</label>
+
+<select id="pose">
+
+<option>None</option>
+<option>Attitude Pose</option>
+<option>Back Turn Pose</option>
+<option>Confident Stand</option>
+<option>Crossed Arms</option>
+<option>Hand on Hip</option>
+<option>Jump Pose</option>
+<option>Kneeling Pose</option>
+<option>Peace Sign</option>
+<option>Power Pose</option>
+<option>Side Pose</option>
+<option>Sitting Pose</option>
+<option>Sassy Pose</option>
+<option>Street Walk</option>
+<option>Stylish Lean</option>
+<option>Thumbs Up</option>
+<option>Urban Stance</option>
+<option>Victory Pose</option>
+<option>Waving Pose</option>
+
+</select>
+
+
+<label>Background</label>
+
+<select id="background">
+
+<option>None</option>
+<option>Anime City</option>
+<option>Color Splash</option>
+<option>Cyberpunk City</option>
+<option>Galaxy</option>
+<option>Glitter Wall</option>
+<option>Graffiti Street</option>
+<option>Luxury Bedroom</option>
+<option>Neon Alley</option>
+<option>Pink Studio</option>
+<option>Retro Arcade</option>
+<option>Street Court</option>
+<option>Sunset Sky</option>
+<option>Urban Rooftop</option>
+<option>Vaporwave</option>
+<option>VIP Club</option>
+<option>White Studio</option>
+
+</select>
+
+
+<label>Accessories</label>
+
+<select id="accessory">
+
+<option>None</option>
+<option>Backpack</option>
+<option>Chain Necklace</option>
+<option>Diamond Chain</option>
+<option>Diamond Watch</option>
+<option>Gold Hoop Earrings</option>
+<option>Luxury Watch</option>
+<option>Mini Purse</option>
+<option>Nose Ring</option>
+<option>Oversized Sunglasses</option>
+<option>Phone</option>
+<option>Ring Stack</option>
+<option>Shoulder Bag</option>
+<option>Street Headphones</option>
+
+</select>
+
+
+<label>Shoes</label>
+
+<select id="shoes">
+
+<option>None</option>
+<option>Air Jordans</option>
+<option>Air Max</option>
+<option>Balenciaga Sneakers</option>
+<option>Basketball Sneakers</option>
+<option>Converse</option>
+<option>Dunks</option>
+<option>Jordan 1s</option>
+<option>Jordan 4s</option>
+<option>Jordan Retro</option>
+<option>Platform Sneakers</option>
+<option>Skate Shoes</option>
+<option>Street Sneakers</option>
+<option>Vans</option>
+<option>Yeezy Sneakers</option>
+
+</select>
+
+
+<button onclick="generate()">Generate Prompt</button>
+
+<button onclick="randomize()">Randomize</button>
+
+<button onclick="copy()">Copy Prompt</button>
+
+
+<textarea id="output"></textarea>
+
+</div>
+
+<script>
+
+function generate(){
+
+let gender=document.getElementById("gender").value
+let race=document.getElementById("race").value
+let eyes=document.getElementById("eyes").value
+let hair=document.getElementById("hair").value
+let skin=document.getElementById("skin").value
+let pose=document.getElementById("pose").value
+let bg=document.getElementById("background").value
+let accessory=document.getElementById("accessory").value
+let shoes=document.getElementById("shoes").value
+
+let prompt=
+
+"Glossy ultra-edgy exaggerated chibi style illustration of a sassy "+gender+
+" teenager with "+race+" features, skin tone level "+skin+
+", "+eyes+" eyes with dramatic lashes, extra glossy lips, "+hair+
+" hairstyle, glam streetwear outfit, wearing "+shoes+
+", pose "+pose+
+", accessories "+accessory+
+", background "+bg+
+", glossy 3D chibi cartoon style, bold outlines, ultra smooth airbrushed shading, soft highlights, luminous glow"
+
+document.getElementById("output").value=prompt
+
+}
+
+
+function randomize(){
+
+let selects=document.querySelectorAll("select")
+
+selects.forEach(select=>{
+let index=Math.floor(Math.random()*select.options.length)
+select.selectedIndex=index
+})
+
+generate()
+
+}
+
+
+function copy(){
+
+let text=document.getElementById("output")
+
+text.select()
+
+document.execCommand("copy")
+
+alert("Prompt copied!")
+
+}
+
+</script>
+
+</body>
+</html>
